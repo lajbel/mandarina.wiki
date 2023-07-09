@@ -1,0 +1,1 @@
+In this section, we will understand how Mandarina works from zero.
