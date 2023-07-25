@@ -1,4 +1,5 @@
-# Mandarina Type Reference
+# Mandarina Type Reference 
+ This is an automatically generated documentation of the types used in Mandarina. See it in [GitHub](https://github.com/lajbel/mandarina/wiki/Types)
 
 # Methods
 
@@ -116,6 +117,8 @@
 ### `say`: NormalAction
 
 ### `show`: VisualAction
+
+### `input`: NormalAction
 
 ### `hide`: NormalAction
 
