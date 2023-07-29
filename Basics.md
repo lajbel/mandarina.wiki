@@ -40,4 +40,24 @@ m.chapter("car1", () => [
 
 ## Actions
 
-An action is what happen inside a chapter, specifically, what happens
+An action is what happens inside a chapter, specifically, what happens in a click. For example, a dialogue, the change of a background, etc. This is an example of an action:
+
+```js
+m.chapter("start", () => [
+    m.say("Hello world!"), // Say action writes something in the textbox.
+]);
+```
+
+Now, when you start the game, you will see the text "Hello world!" in the textbox.
+
+## Characters
+Characters are the people that appear in your visual novel. We should define our characters before our chapters. We will use the `character()` function, as parameter, it needs an `id`, a `display name` and we can define some extra options.
+
+```js
+m.character("j", "Juizy", {
+    color: "#ff0000",
+    image: "juizy.png",
+});
+```
+
+Here, **Juizy** is our character represented by the `j` letter, and we will use it for use another actions related to this character.
