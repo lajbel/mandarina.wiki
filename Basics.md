@@ -15,8 +15,8 @@ const m = mandarina({
 
 Now, we can start using mandarina.
 
-## A chapter
-The sections of your visual novel normally are defined by chapters, like the start chapter, the second chapter, etc. We use this system for define the parts of our novel.
+## Chapters
+The sections of your visual novel normally are defined by chapters, like the start chapter, the second chapter, etc. We use this system to define the parts of our novel.
 
 ```js
 const m = mandarina();
@@ -26,3 +26,18 @@ m.chapter("start", () => [
 ]);
 ```
 
+We can define as many chapters as we want, but all games start in the `start` chapter.
+
+```js
+m.chapter("start", () => [
+    // ...
+]);
+
+m.chapter("car1", () => [
+    // ...
+]);
+```
+
+## Actions
+
+An action is what happen inside a chapter, specifically, what happens
