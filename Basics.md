@@ -60,4 +60,12 @@ m.character("j", "Juizy", {
 });
 ```
 
-Here, **Juizy** is our character represented by the `j` letter, and we will use it for use another actions related to this character.
+Here, **Juizy** is our character represented by the `j` letter, now we can reference this character in actions, for example, in say.
+
+```js
+m.chapter("start", () => [
+    m.say("j", "Hello world!"),
+]);
+```
+
+See more about actions in the [Actions](#actions) section.
