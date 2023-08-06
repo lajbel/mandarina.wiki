@@ -68,4 +68,4 @@ m.chapter("start", () => [
 ]);
 ```
 
-See more about actions in the [Actions](#actions) section.
+See more about actions in the [Actions](/Actions.md) section.
