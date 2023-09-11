@@ -1,7 +1,17 @@
-# Mandarina
-Mandarina is a web visual novel engine made to be easy, light and speed development of visual novels for jamming and events. Is also focused in the good integration of minigames through the novel using `kaboom.js`
+---
+layout: default
+title: Home
+nav_order: 1
+---
 
-## Contribute
-You can contribute to this project:
+# ![Mandarina 🍊](images/mandarina_logo_orange.png)
 
-<a href='https://ko-fi.com/lajbel' target='_blank'><img height='35' style='border:0px;height:46px;' src='https://az743702.vo.msecnd.net/cdn/kofi3.png?v=0' border='0' alt='Buy Me a Coffee at ko-fi.com' />
+Mandarina is a visual novel engine made for be simple.
+
+## Features
+
+-   📖 Simple verbal language for creating visual novels.
+-   🧑‍💻 All in coding, no difficult visual editors.
+-   🎨 Fully customizable.
+-   👾 Easy to integrate minigames
+-   💥 Based in kaboom.js
