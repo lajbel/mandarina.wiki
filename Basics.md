@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Basics of Mandarina
+title: Basics
 nav_order: 2
 ---
 
 # Basics
 
-In this section, we will understand how Mandarina works from zero.
+In this section, we will understand how Mandarina works from zero and will see all basic use functions.
 
 ## Mandarina function
 We start using the `mandarina()` function, this function takes care of create our base game, and can receive some options.
@@ -111,3 +111,4 @@ m.chapter("start", () => [
         },
     }),
 ]);
+```
