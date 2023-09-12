@@ -1,4 +1,4 @@
-# My menu
+# Mandarina
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
