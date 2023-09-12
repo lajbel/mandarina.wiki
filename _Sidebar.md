@@ -1,6 +1,6 @@
 # Mandarina
 - [🏠 Home][home]
-- [🍊 Mandarina Basics][basics]
+- [🍊 Basics][basics]
 - [👟 Actions][actions]
 
 [home]: https://github.com/lajbel/mandarina/wiki/Home
