@@ -1,8 +1,8 @@
 # Mandarina
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [🏠 Home][home]
+* [🍊 Mandarina Basics][basics]
+* [👟 Actions][actions]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/lajbel/mandarina/wiki/Home
+[basics]: https://github.com/lajbel/mandarina/wiki/Basics
+[actions]: https://github.com/lajbel/mandarina/wiki/Actions
