@@ -1,7 +1,7 @@
 # Mandarina
-* [🏠 Home][home]
-* [🍊 Mandarina Basics][basics]
-* [👟 Actions][actions]
+## [🏠 Home][home]
+## [🍊 Mandarina Basics][basics]
+## [👟 Actions][actions]
 
 [home]: https://github.com/lajbel/mandarina/wiki/Home
 [basics]: https://github.com/lajbel/mandarina/wiki/Basics
